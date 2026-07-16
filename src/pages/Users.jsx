@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from "react";
 import {
   FaUsers,
-  FaUser,
+ 
   FaPlusCircle,
   FaEdit,
   FaTrash,
   FaEye,
   FaEyeSlash,
 } from "react-icons/fa";
-import { MdLock } from "react-icons/md";
+
 
 const Users = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -134,9 +134,7 @@ const Users = () => {
                 </label>
 
                 <div className="input-wrapper1">
-                  <div className="pr">
-                    <FaUser className="input-icon " />
-                  </div>
+                  
                   <input
                     type="text"
                     value={name}
@@ -153,9 +151,7 @@ const Users = () => {
                 </label>
 
                 <div className="input-wrapper1  position-relative">
-                  <div className="pr">
-                    <MdLock className="input-icon" />
-                  </div>
+                 
                   <input
                     type={showPassword ? "text" : "password"}
                     placeholder="Enter Password"
