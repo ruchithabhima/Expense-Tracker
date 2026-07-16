@@ -6,10 +6,9 @@ import {
   FaWallet,
   FaUsers,
   FaPlusCircle,
-  FaUser,
-  FaRupeeSign,
+  
   FaCalendarAlt,
-  FaRegStickyNote,
+ 
 } from "react-icons/fa";
 import { BsWallet2 } from "react-icons/bs";
 const IncomeManagement = () => {
@@ -84,9 +83,7 @@ incomeList.filter(
                 </label>
 
                 <div className="input-wrapper1">
-                  <div className="pr">
-                    <FaUser className="input-icon " />
-                  </div>
+                  
                   <input
                     type="text"
                     placeholder="Enter income source"
@@ -103,9 +100,7 @@ incomeList.filter(
                 </label>
 
                 <div className="input-wrapper1">
-                  <div className="pr">
-                    <FaRupeeSign className="input-icon" />
-                  </div>
+                 
                   <input
                     type="number"
                     placeholder="Enter amount"
@@ -136,9 +131,7 @@ incomeList.filter(
                 <label>Remarks (Optional)</label>
 
                 <div className="input-wrapper1">
-                  <div className="pr">
-                    <FaRegStickyNote className="input-icon" />
-                  </div>
+                 
                   <input
                     type="text"
                     placeholder="Enter remarks (optional)"
